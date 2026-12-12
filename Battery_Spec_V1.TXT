@@ -1,0 +1,16 @@
+{
+ "checker": null,
+ "error_cases": [],
+ "program": "Pipeline/Run_Pipeline_Proof_FixA_V1.PY",
+ "road": "stdin",
+ "target_name": "3D Model Editor - repo self-test face (Run_Pipeline_Proof_FixA_V1.PY)",
+ "timeout_seconds": 180,
+ "valid_cases": [
+  {
+   "expect_contains": [],
+   "expect_exit": 0,
+   "input": "",
+   "name": "face_full_pass"
+  }
+ ]
+}
