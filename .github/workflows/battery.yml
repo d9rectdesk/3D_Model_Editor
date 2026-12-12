@@ -1,0 +1,20 @@
+# Gate battery gate - thin caller. The battery itself lives in
+# the Gate repo as a reusable workflow; this file only invokes
+# it. It lands in an adopting repo at .github/workflows/battery.yml.
+# The run fails unless the battery verdict reads WITHIN_MARGIN,
+# and the analysis record is uploaded as a run artifact either way.
+
+name: Gate Battery Gate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  battery:
+    name: Gate Battery
+    uses: d9rectdesk/Gate/.github/workflows/battery-reusable.yml@main
